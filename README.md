@@ -4,7 +4,7 @@ AI 绘画工作台：无限画布 + ComfyUI 工作流（本地 / RunningHub 云�
 + 本地资产库 + LoRA 管理器 + 坐标编辑器（MOSS/Flux3 布局提示词可视化制作）
 + agent 智能体（可自动驱动画布执行任务）与 MCP 扩展。
 
-项目还在开发中，可以加入QQ群讨论：1108755625
+项目还在开发中，可以加入QQ群讨论：1138653365
 
 ![LumenLight 界面总览](docs/images/ui-overview.png)
 
