@@ -38,7 +38,7 @@ AI 绘画工作台：无限画布 + ComfyUI 工作流（本地 / RunningHub 云�
 ## 下载与启动
 
 1. 从 [Releases](../../releases) 下载发行包 zip，解压到任意目录；
-2. 双击 `start-server.bat` 启动，浏览器自动打开工作台。
+2. 双击 `LumenLight.exe` 启动，浏览器自动打开工作台。
 
 ## ComfyUI 工作流说明
 
